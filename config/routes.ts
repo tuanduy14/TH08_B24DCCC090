@@ -25,6 +25,43 @@
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/blog',
+		name: 'Blog',
+		icon: 'ReadOutlined',
+		routes: [
+			{
+				path: '/blog',
+				redirect: '/blog/home',
+			},
+			{
+				path: '/blog/home',
+				name: 'Trang chủ Blog',
+				component: './Blog/Home',
+			},
+			{
+				path: '/blog/quan-ly',
+				name: 'Quản lý bài viết',
+				component: './Blog/Manage',
+			},
+			{
+				path: '/blog/tags',
+				name: 'Quản lý thẻ',
+				component: './Blog/Tags',
+			},
+			{
+				path: '/blog/about',
+				name: 'Giới thiệu',
+				component: './TienIch/GioiThieu',
+			},
+			{
+				path: '/blog/:slug',
+				name: 'Chi tiết bài viết',
+				component: './Blog/Detail',
+				hideInMenu: true,
+			},
+		],
+	},
+	{
 		path: '/gioi-thieu',
 		name: 'About',
 		component: './TienIch/GioiThieu',
